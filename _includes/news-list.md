@@ -1,5 +1,5 @@
 <ul class="news-list">
-<li><strong>12/26:</strong> Our new preprint, "Joint Neural Operator for Efficient Geothermal Forecasting and Inference under Uncertainty," is on <a href="https://arxiv.org/html/2612.38372v1">arXiv</a>! Joint work with Yulong Liu, Chloé Arson, and Yunan Yang.</li>
+<li><strong>12/26:</strong> Our new preprint, "Joint neural operator for efficient geothermal forecasting and inference under uncertainty," is on <a href="https://arxiv.org/html/2612.38372v1">arXiv</a>! Joint work with Yulong Liu, Chloé Arson, and Yunan Yang.</li>
    
    <li><strong>12/26:</strong> Spoke in the <a href="https://sites.google.com/view/rutgers-math-data-seminar">Math and Data Seminar</a> at Rutgers University.</li>
 
