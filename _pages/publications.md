@@ -8,6 +8,7 @@ author_profile: true
 
 **Preprints**
 
+* Yulong Liu, **Jonah Botvinick-Greenhouse**, Yunan Yang, and Chloé Arson. “Joint neural operator for efficient geothermal forecasting and inference under uncertainty”. arXiv preprint [arXiv:2612.38372](https://arxiv.org/abs/2612.38372) (2026).
 * Yinong Huang, **Jonah Botvinick-Greenhouse**, and Yunan Yang. “Data-Adaptive Learning of Dynamical Systems by Matching Transfer Operators and Invariant Measures”. arXiv preprint [arXiv:2607.00391](https://arxiv.org/abs/2607.00391) (2026).
 * **Jonah Botvinick-Greenhouse** and Yunan Yang. “On the Unique Recovery of Transport Maps and Vector Fields from Finite Measure-Valued Data”. arXiv preprint [arXiv:2604.07671](https://arxiv.org/abs/2604.07671) (2026).
 * **Jonah Botvinick-Greenhouse**. “Invariant Measures for Data-Driven Dynamical System Identification: Analysis and Application”. arXiv preprint [arXiv:2502.05204](https://arxiv.org/abs/2502.05204) (2025).
