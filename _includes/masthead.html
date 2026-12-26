@@ -1,7 +1,115 @@
 {% include base_path %}
 
+<style>
+  .mobile-site-nav { display: none; }
+  @media (max-width: 57.8124em) {
+    html { scroll-padding-top: 5rem; }
+    .masthead {
+      position: sticky;
+      top: 0;
+      background: white;
+      animation: none;
+      border-bottom: 1px solid #dce3ea;
+    }
+    .masthead__inner-wrap { padding: .45rem 1rem; }
+    /* Keep the theme's width calculations working while the desktop bar is offscreen. */
+    .masthead__menu { position: absolute; inset: 0; visibility: hidden; overflow: hidden; }
+    .sidebar .author__urls-wrapper { display: none; }
+    .mobile-site-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      color: #123c69;
+    }
+    .mobile-site-nav a { color: inherit; }
+    .mobile-site-nav > a { font-weight: 600; line-height: 1.2; overflow-wrap: anywhere; }
+    .mobile-site-nav summary {
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+      cursor: pointer;
+      list-style: none;
+      min-height: 44px;
+      padding: 0 .85rem;
+      border-radius: .45rem;
+      background: #123c69;
+      color: white;
+      font-size: .94rem;
+      font-weight: 600;
+    }
+    .mobile-site-nav summary::-webkit-details-marker { display: none; }
+    .mobile-site-nav summary::after {
+      content: "";
+      width: .45em;
+      height: .45em;
+      border: solid currentColor;
+      border-width: 0 2px 2px 0;
+      transform: translateY(-2px) rotate(45deg);
+    }
+    .mobile-site-nav details[open] summary::after { transform: translateY(2px) rotate(225deg); }
+    .mobile-site-panel {
+      position: absolute;
+      top: 100%;
+      right: 0;
+      left: 0;
+      padding: .65rem 1rem 1rem;
+      background: white;
+      box-shadow: 0 8px 14px rgba(18,60,105,.14);
+      max-height: calc(100vh - 5rem);
+      max-height: calc(100dvh - 5rem);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+    .mobile-site-panel ul {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      gap: .2rem;
+    }
+    .mobile-site-panel li { margin: 0; }
+    .mobile-site-panel a {
+      display: flex;
+      align-items: center;
+      padding: .45rem .65rem;
+      min-height: 44px;
+      border-radius: .3rem;
+      line-height: 1.25;
+      font-size: .96rem;
+    }
+    .mobile-site-panel a:is(:hover, :focus-visible, [aria-current]) {
+      background: #eaf3fb;
+      font-weight: 600;
+    }
+    .mobile-site-panel .mobile-contact {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: .65rem;
+      border-top: 1px solid #dce3ea;
+      padding-top: .45rem;
+    }
+    .mobile-contact a { font-size: .85rem; gap: .25em; }
+  }
+</style>
+
 <div class="masthead">
   <div class="masthead__inner-wrap">
+    <nav class="mobile-site-nav" aria-label="Mobile navigation">
+      <a href="{{ '/' | relative_url }}">{{ site.name | escape }}</a>
+      <details>
+        <summary>Navigate</summary>
+        <div class="mobile-site-panel">
+          <ul>
+            <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a></li>
+            {% for link in site.data.navigation.main %}
+              <li><a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      </details>
+    </nav>
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <button><div class="navicon"></div></button>
@@ -21,3 +129,29 @@
     </div>
   </div>
 </div>
+<script>
+  (function () {
+    var menu = document.querySelector('.mobile-site-nav details');
+    document.addEventListener('DOMContentLoaded', function () {
+      var links = document.querySelectorAll('.author__urls a');
+      if (!links.length) return;
+      var contact = document.createElement('div');
+      contact.className = 'mobile-contact';
+      links.forEach(function (link) { contact.appendChild(link.cloneNode(true)); });
+      menu.querySelector('.mobile-site-panel').appendChild(contact);
+    });
+    document.addEventListener('click', function (event) {
+      if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+    document.addEventListener('focusin', function (event) {
+      if (!menu.contains(event.target)) menu.open = false;
+    });
+    window.addEventListener('pageshow', function () { menu.open = false; });
+  }());
+</script>
