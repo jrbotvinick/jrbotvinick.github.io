@@ -24,6 +24,11 @@ author_profile: true
   margin-bottom: 0.8em;
 }
 
+.talks-column h2 { font-size: 1.23em; line-height: 1.35; }
+.talks-column h2:not(:first-child) { margin-top: 1.75em; }
+.talks-column .talk-date { font-size: .88em; color: #495b6b; white-space: nowrap; }
+.talks-column ul { padding-left: 1.25em; }
+
 .talks-column li {
   margin-bottom: 1em;
   line-height: 1.55;
@@ -156,65 +161,79 @@ author_profile: true
 
 <section class="talks-column" markdown="1">
 
-* MSRNE Generative Modeling & Sampling Workshop, contributed talk. “Unique Recovery of Transport Maps and Vector Fields from Finite Measure-Valued Data.” (August 2026)
-  
-* SIAM UQ, minisymposium on measure flows for inverse problems and machine learning. “Invariant Measures for Data-Driven Dynamical System Identification.” (March 2026)
+## Invited Talks and Minisymposia
 
-* Sandia National Laboratories, seminar talk. “Measure Transport for Data-Driven Dynamical System Identification and State Reconstruction.” (January 2026)
-  
-* Yale University, Lu Group. “Measure Transport for Modeling Dynamical Systems: Data-Driven System Identification and State Reconstruction.” (December 2025)
+* Rutgers University, Math and Data Seminar, invited talk. <br><em>“Measure Transport for Data-Driven Dynamical Systems.”</em> <span class="talk-date">(December 2026)</span>
 
-* Yale University, Krishnaswamy Lab. “Measure Transport for Modeling Dynamical Systems: System Identification and State Reconstruction.” (December 2025)
+* University of Minnesota Twin Cities, Data Science Seminar, invited talk. <br><em>“Measure Transport for Data-Driven Dynamical Systems.”</em> <span class="talk-date">(November 2026)</span>
 
-* SIAM NNP, minisymposium on modeling and computation of transport problems. “Invariant Measures for Data-Driven Dynamical System Identification.” (November 2025)
+* Wesleyan University, Wave Transport in Complex Systems Laboratory, invited talk. <br><em>“Measure Transport for Data-Driven Dynamical Systems: Identification, Reconstruction, and Forecasting.”</em> <span class="talk-date">(October 2026)</span>
 
-* Interdisciplinary Scientific Computing Laboratory Seminar (remote). “Measure Transport Techniques for Modeling Dynamical Systems: Data-Driven System Identification and State Reconstruction.” (September 2025)
+* Yale University, FDS Seminar: Meet our postdocs. <br><em>“Unique Recovery of Transport Maps and Vector Fields from Finite Measure-Valued Data.”</em> <span class="talk-date">(September 2026)</span>
 
-* UCSD Mathematics of Information, Data, and Signals Seminar. “Measure Transport Techniques for Modeling Dynamical Systems: Data-Driven System Identification and Attractor Reconstruction.” (May 2025)
+* SIAM UQ, minisymposium on measure flows for inverse problems and machine learning. <br><em>“Invariant Measures for Data-Driven Dynamical System Identification.”</em> <span class="talk-date">(March 2026)</span>
 
-* SIAM Conference on Applications of Dynamical Systems, minisymposium on learning with dynamical systems and their observable statistics. “Invariant Measures for Data-Driven Dynamical System Identification.” (May 2025)
+* Yale University, FDS seminar (virtual). <br><em>“Measure Transport for Data-Driven Dynamical Systems.”</em> <span class="talk-date">(February 2026)</span>
 
-* Oberwolfach Workshop on Computational Multiscale Methods. “Invariant Measures for Data-Driven Dynamical System Identification.” (April 2025)
+* Sandia National Laboratories, seminar talk. <br><em>“Measure Transport for Data-Driven Dynamical System Identification and State Reconstruction.”</em> <span class="talk-date">(January 2026)</span>
 
-* SIAM Conference on Computational Science and Engineering, minisymposium on stable prediction of dynamical systems. “Invariant Measures in Time-Delay Coordinates for Unique Dynamical System Identification.” (April 2025)
+* Yale University, Lu Group (virtual). <br><em>“Measure Transport for Modeling Dynamical Systems: Data-Driven System Identification and State Reconstruction.”</em> <span class="talk-date">(December 2025)</span>
 
-* SIAM Conference on the Mathematics of Data Science, minisymposium on fast and scalable Bayesian inference. “Measure-Theoretic Time-Delay Embedding.” (October 2024)
+* Yale University, Krishnaswamy Lab. <br><em>“Measure Transport for Modeling Dynamical Systems: System Identification and State Reconstruction.”</em> <span class="talk-date">(December 2025)</span>
 
-* SIAM Conference on the Mathematics of Data Science, poster presentation. “Invariant Measures in Time-Delay Coordinates for Unique Dynamical System Identification.” (October 2024)
+* SIAM NNP, minisymposium on modeling and computation of transport problems. <br><em>“Invariant Measures for Data-Driven Dynamical System Identification.”</em> <span class="talk-date">(November 2025)</span>
 
-* Cornell University Young Researchers Workshop, poster presentation. “Generative Modeling of Time-Dependent Densities via Optimal Transport and Projection Pursuit.” (October 2024)
+* Interdisciplinary Scientific Computing Laboratory Seminar (remote). <br><em>“Measure Transport Techniques for Modeling Dynamical Systems: Data-Driven System Identification and State Reconstruction.”</em> <span class="talk-date">(September 2025)</span>
 
-* NDSEG Fellows Conference, poster presentation. “Learning Dynamics on Invariant Measures Using PDE-Constrained Optimization.” (July 2024)
+* UCSD Mathematics of Information, Data, and Signals Seminar. <br><em>“Measure Transport Techniques for Modeling Dynamical Systems: Data-Driven System Identification and Attractor Reconstruction.”</em> <span class="talk-date">(May 2025)</span>
 
-* IPAM International Conference on Multiscale Modeling and Simulation Based on Physics and Data, poster presentation. “Learning Dynamics on Invariant Measures Using PDE-Constrained Optimization.” (April 2024)
+* SIAM Conference on Applications of Dynamical Systems, minisymposium on learning with dynamical systems and their observable statistics. <br><em>“Invariant Measures for Data-Driven Dynamical System Identification.”</em> <span class="talk-date">(May 2025)</span>
 
-* Cornell University Scientific Computing and Numerical Analysis (SCAN) Seminar. “Learning Dynamics on Invariant Measures Using PDE-Constrained Optimization.” (December 2023)
+* SIAM Conference on Computational Science and Engineering, minisymposium on stable prediction of dynamical systems. <br><em>“Invariant Measures in Time-Delay Coordinates for Unique Dynamical System Identification.”</em> <span class="talk-date">(April 2025)</span>
 
-* SIAM NNP, contributed talk. “Learning Dynamics on Invariant Measures Using PDE-Constrained Optimization.” (October 2023)
+* SIAM Conference on the Mathematics of Data Science, minisymposium on fast and scalable Bayesian inference. <br><em>“Measure-Theoretic Time-Delay Embedding.”</em> <span class="talk-date">(October 2024)</span>
 
-* ICIAM, contributed talk (virtual). “Learning Dynamical Systems from Invariant Measures.” (August 2023)
+* Cornell University Scientific Computing and Numerical Analysis (SCAN) Seminar. <br><em>“Learning Dynamics on Invariant Measures Using PDE-Constrained Optimization.”</em> <span class="talk-date">(December 2023)</span>
 
-* ETH-ITS Workshop: Emerging Topics in Applications of Optimal Transport, poster presentation. “Generative Modeling of Time-Dependent Densities via Optimal Transport and Projection Pursuit.” (June 2023)
+* SIAM Annual Meeting, minisymposium on machine learning for inverse problems and dynamical systems (virtual). <br><em>“Learning Dynamical Systems with Invariant Measures.”</em> <span class="talk-date">(August 2022)</span>
 
-* NJIT Frontiers in Applied and Computational Mathematics (FACM) Conference, poster presentation (third-place prize). “Generative Modeling of Time-Dependent Densities via Optimal Transport and Projection Pursuit.” (May 2023)
+* UBC Physics and Astronomy Colloquium (virtual). <br><em>“Juggling Dynamics.”</em> <span class="talk-date">(November 2021)</span>
 
-* SIAM Conference on Applications of Dynamical Systems, contributed talk. “Generative Modeling of Time-Dependent Densities via Optimal Transport and Projection Pursuit.” (May 2023)
+* Physics Today Webinar, Editor Series (virtual). <br><em>“Juggling Dynamics.”</em> <span class="talk-date">(August 2021)</span>
 
-* BIRS Workshop: New Ideas in Computational Inverse Problems. “Learning Dynamical Systems from Invariant Measures.” (October 2022)
+## Contributed Talks and Posters
 
-* SIAM Annual Meeting, minisymposium on machine learning for inverse problems and dynamical systems (virtual). “Learning Dynamical Systems with Invariant Measures.” (August 2022)
+* MSRNE Generative Modeling & Sampling Workshop, contributed talk. <br><em>“Unique Recovery of Transport Maps and Vector Fields from Finite Measure-Valued Data.”</em> <span class="talk-date">(August 2026)</span>
 
-* UBC Physics and Astronomy Colloquium (virtual). “Juggling Dynamics.” (November 2021)
+* Oberwolfach Workshop on Computational Multiscale Methods. <br><em>“Invariant Measures for Data-Driven Dynamical System Identification.”</em> <span class="talk-date">(April 2025)</span>
 
-* Physics Today Webinar, Editor Series (virtual). “Juggling Dynamics.” (August 2021)
+* SIAM Conference on the Mathematics of Data Science, poster presentation. <br><em>“Invariant Measures in Time-Delay Coordinates for Unique Dynamical System Identification.”</em> <span class="talk-date">(October 2024)</span>
 
-* Amherst College thesis defense. “An Introduction to the Theory of the Ergodic Partition.” (May 2021)
+* Cornell University Young Researchers Workshop, poster presentation. <br><em>“Generative Modeling of Time-Dependent Densities via Optimal Transport and Projection Pursuit.”</em> <span class="talk-date">(October 2024)</span>
 
-* Joint Mathematics Meetings (JMM), poster presentation (honorable mention, virtual). “An Unstructured Mesh Approach to Nonlinear Noise Reduction.” (January 2021)
+* NDSEG Fellows Conference, poster presentation. <br><em>“Learning Dynamics on Invariant Measures Using PDE-Constrained Optimization.”</em> <span class="talk-date">(July 2024)</span>
 
-* Southern California REU Conference (virtual). “An Unstructured Mesh Approach to Nonlinear Noise Reduction.” (July 2020)
+* IPAM International Conference on Multiscale Modeling and Simulation Based on Physics and Data, poster presentation. <br><em>“Learning Dynamics on Invariant Measures Using PDE-Constrained Optimization.”</em> <span class="talk-date">(April 2024)</span>
 
-* UMass Amherst REU Conference. “On a Nonlinear Random Walk on Graphs.” (July 2019)
+* SIAM NNP, contributed talk. <br><em>“Learning Dynamics on Invariant Measures Using PDE-Constrained Optimization.”</em> <span class="talk-date">(October 2023)</span>
+
+* ICIAM, contributed talk (virtual). <br><em>“Learning Dynamical Systems from Invariant Measures.”</em> <span class="talk-date">(August 2023)</span>
+
+* ETH-ITS Workshop: Emerging Topics in Applications of Optimal Transport, poster presentation. <br><em>“Generative Modeling of Time-Dependent Densities via Optimal Transport and Projection Pursuit.”</em> <span class="talk-date">(June 2023)</span>
+
+* NJIT Frontiers in Applied and Computational Mathematics (FACM) Conference, poster presentation (third-place prize). <br><em>“Generative Modeling of Time-Dependent Densities via Optimal Transport and Projection Pursuit.”</em> <span class="talk-date">(May 2023)</span>
+
+* SIAM Conference on Applications of Dynamical Systems, contributed talk. <br><em>“Generative Modeling of Time-Dependent Densities via Optimal Transport and Projection Pursuit.”</em> <span class="talk-date">(May 2023)</span>
+
+* BIRS Workshop: New Ideas in Computational Inverse Problems. <br><em>“Learning Dynamical Systems from Invariant Measures.”</em> <span class="talk-date">(October 2022)</span>
+
+* Amherst College thesis defense. <br><em>“An Introduction to the Theory of the Ergodic Partition.”</em> <span class="talk-date">(May 2021)</span>
+
+* Joint Mathematics Meetings (JMM), poster presentation (honorable mention, virtual). <br><em>“An Unstructured Mesh Approach to Nonlinear Noise Reduction.”</em> <span class="talk-date">(January 2021)</span>
+
+* Southern California REU Conference (virtual). <br><em>“An Unstructured Mesh Approach to Nonlinear Noise Reduction.”</em> <span class="talk-date">(July 2020)</span>
+
+* UMass Amherst REU Conference. <br><em>“On a Nonlinear Random Walk on Graphs.”</em> <span class="talk-date">(July 2019)</span>
 
 </section>
 

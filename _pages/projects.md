@@ -269,6 +269,20 @@ author_profile: true
   <section class="research-section" aria-labelledby="scientific-machine-learning">
     <h2 class="research-section-title" id="scientific-machine-learning">Scientific Machine Learning</h2>
     <article class="research-project">
+      <a class="research-image" href="https://arxiv.org/abs/2612.38372" aria-label="arXiv — Joint neural operator for efficient geothermal forecasting and inference under uncertainty">
+        <img src="{{ '/images/geouno-geothermal.webp' | relative_url }}" width="822" height="810" loading="lazy" alt="Cold water flows through fractured rock and returns as hot water in a geothermal reservoir.">
+      </a>
+      <div>
+        <h3 class="research-project-title">Joint neural operator for efficient geothermal forecasting and inference under uncertainty</h3>
+        <p class="research-authors">Yulong Liu, Jonah Botvinick-Greenhouse, Yunan Yang, and Chloé Arson</p>
+        <p class="research-publication">arXiv preprint (2026)</p>
+        <p class="research-links">
+          <a href="https://arxiv.org/abs/2612.38372">arXiv</a>
+          <a href="https://github.com/Yulongggggg/AVF_geothermal">Code</a>
+        </p>
+      </div>
+    </article>
+    <article class="research-project">
       <a class="research-image" href="https://onepetro.org/ARMAUSRMS/proceedings/ARMA26/ARMA26/D022S043R004/801293" aria-label="Conference — Operator Learning Surrogate Modeling of Hydraulically Fractured Geothermal Injection-Production Systems: A Cornell Case Study">
         <img src="https://github.com/user-attachments/assets/d06cdbfd-559b-48a2-98b9-5bb979a8d975" alt="">
       </a>
