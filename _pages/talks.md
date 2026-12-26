@@ -86,7 +86,7 @@ permalink: /talks/
 
 <aside class="poster-column">
 
-<section class="video-feature" aria-labelledby="research-video-heading">
+<section class="video-feature" aria-label="ISCL seminar video">
 
 
 <div class="kaltura-video">
@@ -104,7 +104,7 @@ permalink: /talks/
 
 </section>
 
-<section class="poster-showcase" aria-labelledby="selected-posters-heading">
+<section class="poster-showcase" aria-label="Selected posters">
 
 
 <div class="poster-grid">

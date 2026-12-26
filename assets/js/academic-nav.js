@@ -10,6 +10,13 @@
   document.addEventListener("focusin", (event) => {
     if (!menu.contains(event.target)) close();
   });
+  // Clicks inside an embedded document do not bubble to this page.
+  window.addEventListener("blur", () => {
+    if (!menu.open) return;
+    requestAnimationFrame(() => {
+      if (document.activeElement instanceof HTMLIFrameElement) close();
+    });
+  });
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && menu.open) {
       close();
