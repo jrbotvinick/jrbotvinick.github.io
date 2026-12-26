@@ -1,0 +1,43 @@
+---
+layout: compress
+---
+{% include base_path %}
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+  <body>
+    {% include browser-upgrade.html %}
+    {% include academic-nav.html %}
+
+    {% if page.url == '/' %}
+      <main id="main">
+        {% include academic-profile.html %}
+        <div class="wrap intro">
+          {{ content }}
+        </div>
+      </main>
+    {% else %}
+      <main id="main" class="wrap inner {{ page.url | remove: '/' | escape }}">
+        <h1>{{ page.title | default: 'Curriculum Vitae' | escape }}</h1>
+        {{ content }}
+      </main>
+    {% endif %}
+
+    <footer class="wrap">
+      {% unless page.url == '/' %}
+        <div class="footer-contacts">
+          <a href="mailto:{{ site.author.email }}">Email</a>
+          {% include academic-links.html %}
+        </div>
+      {% endunless %}
+      {% include footer/custom.html %}
+      {% include footer.html %}
+    </footer>
+    <script src="{{ '/assets/js/academic-nav.js' | relative_url }}"></script>
+    {% include analytics.html %}
+    {% include /comments-providers/scripts.html %}
+  </body>
+</html>

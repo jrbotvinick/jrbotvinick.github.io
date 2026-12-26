@@ -1,8 +1,7 @@
 ---
-layout: archive
+layout: academic
 title: "News"
 permalink: /news/
-author_profile: true
 ---
 
 <div class="news-archive">

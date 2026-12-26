@@ -16,6 +16,10 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
+{% if page.layout == "academic" %}
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+{% else %}
+  <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
+{% endif %}
 
 <meta http-equiv="cleartype" content="on">

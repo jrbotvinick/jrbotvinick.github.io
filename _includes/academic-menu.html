@@ -1,0 +1,4 @@
+<a href="{{ include.prefix }}/"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+{% for link in site.data.navigation.main %}
+  <a href="{% unless link.url contains '://' %}{{ include.prefix }}{% endunless %}{{ link.url | escape }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+{% endfor %}

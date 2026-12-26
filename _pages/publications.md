@@ -1,34 +1,8 @@
 ---
-layout: archive
+layout: academic
 title: "Publications"
 permalink: /publications/
-author_profile: true
 ---
-
-<style>
-.cv-publications h2 {
-  font-family: inherit;
-  font-size: 1.2em;
-  font-weight: 400;
-  font-style: italic;
-  line-height: 1.35;
-  margin: 1.5em 0 .65em;
-  padding: 0;
-  border: 0;
-  color: inherit;
-}
-.cv-publications h2:first-child { margin-top: 0; }
-.cv-publications ul { list-style: none; padding: 0; margin: 0; }
-.cv-publications li {
-  display: grid;
-  grid-template-columns: 2.55em minmax(0, 1fr);
-  gap: .35em;
-  margin-bottom: .85em;
-  line-height: 1.55;
-  overflow-wrap: anywhere;
-}
-.cv-publications .pub-label { color: #37404a; }
-</style>
 
 <div class="cv-publications">
   <h2>Preprints</h2>

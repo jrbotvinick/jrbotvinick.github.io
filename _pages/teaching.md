@@ -1,8 +1,7 @@
 ---
-layout: archive
+layout: academic
 title: "Teaching and Mentorship"
 permalink: /teaching/
-author_profile: true
 ---
 
 **Cornell University**

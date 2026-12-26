@@ -1,0 +1,20 @@
+<section class="profile">
+  <div class="wrap hero">
+    <img class="headshot" src="{{ site.author.avatar | prepend: '/images/' | prepend: base_path }}" alt="{{ site.author.name | escape }}" width="800" height="800">
+    <div class="identity">
+      <h1>{{ site.author.name | escape }}</h1>
+      <div class="post">Postdoctoral Fellow</div>
+      <div class="affiliation">Yale University, <a class="institute" href="https://fds.yale.edu">Institute for Foundations of Data Science (FDS)</a></div>
+      <div class="details">
+        <div class="office">
+          <div><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></svg>Kline Tower 1317</div>
+          <span>219 Prospect Street, New Haven, CT 06511</span>
+        </div>
+        <a href="mailto:{{ site.author.email }}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>{{ site.author.email }}</a>
+      </div>
+      <div class="social">
+        {% include academic-links.html %}
+      </div>
+    </div>
+  </div>
+</section>
