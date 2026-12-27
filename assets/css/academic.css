@@ -90,6 +90,7 @@ strong {
 /* Navigation */
 .top {
   background: white;
+  border-bottom: 1px solid var(--line);
   position: sticky;
   top: 0;
   z-index: 3;
@@ -117,9 +118,12 @@ strong {
   height: 100%;
   position: relative;
 }
-.bar nav a:hover {
-  text-decoration: none;
+.bar nav a:hover,
+.bar nav a:focus-visible {
   color: var(--blue);
+  text-decoration: underline;
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.28em;
 }
 .bar a[aria-current] {
   color: var(--blue);
@@ -227,7 +231,9 @@ summary {
   display: grid;
   grid-template-columns: 1.63fr 1fr;
   gap: 6%;
-  padding-block: 60px 42px;
+  margin-top: 32px;
+  border-top: 1px solid var(--line);
+  padding-block: 28px 42px;
 }
 .intro p {
   line-height: 1.74;
@@ -349,6 +355,9 @@ footer {
   grid-template-columns: min(23%, 215px) minmax(0, 1fr);
   gap: 3.8%;
   padding: 26px 0;
+}
+.research-project + .research-project {
+  border-top: 1px solid var(--line);
 }
 .research-image img {
   display: block;
@@ -680,7 +689,8 @@ footer {
   }
   .intro {
     gap: 4%;
-    padding-top: 47px;
+    margin-top: 25px;
+    padding-top: 22px;
   }
   .news {
     padding-left: 22px;
@@ -779,7 +789,8 @@ footer {
   }
   .intro {
     display: block;
-    padding-block: 38px 24px;
+    margin-top: 19px;
+    padding-block: 19px 24px;
   }
   .intro h2,
   h2 {
