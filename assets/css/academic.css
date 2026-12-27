@@ -159,24 +159,6 @@ strong {
   display: block;
   aspect-ratio: 1;
 }
-.identity {
-  position: relative;
-}
-.profile-lorenz {
-  position: absolute;
-  bottom: 5px;
-  right: 0;
-  width: min(27%, 187px);
-}
-.profile-lorenz img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.profile-lorenz:focus-visible {
-  outline: 2px solid var(--blue);
-  outline-offset: 3px;
-}
 .identity h1 {
   margin-bottom: 13px;
   font-size: clamp(31px, 3.93vw, 49.5px);
@@ -598,12 +580,6 @@ footer {
 }
 
 /* Responsive layout */
-@media (max-width: 1240px) {
-  .profile-lorenz {
-    width: min(24%, 138px);
-    bottom: 45px;
-  }
-}
 @media (max-width: 1070px) {
   .wrap {
     width: 92%;
@@ -625,10 +601,6 @@ footer {
   }
 }
 @media (max-width: 930px) {
-  .profile-lorenz {
-    width: min(24%, 124px);
-    bottom: 40px;
-  }
   .wide {
     display: none;
   }
@@ -826,22 +798,10 @@ footer {
     width: 20px;
     height: 20px;
   }
-  /* Center the figure on the rule between the profile and About. */
-  #main {
-    --intro-gap: 46px;
-  }
-  .profile-lorenz {
-    inset: calc(100% + var(--intro-gap) + 1px) auto auto 50%;
-    transform: translate(-51%, -51%);
-    box-sizing: content-box;
-    width: 83px;
-    padding: 0 12px 0 9px;
-    background: white;
-  }
   .intro {
     display: block;
-    margin-top: var(--intro-gap);
-    padding-block: 44px 24px;
+    margin-top: 19px;
+    padding-block: 19px 24px;
   }
   .intro h2,
   h2 {
