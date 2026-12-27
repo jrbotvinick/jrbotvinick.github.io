@@ -114,8 +114,22 @@ strong {
   justify-content: space-between;
   height: 78px;
 }
-.wide {
+.lorenz-home {
+  flex: none;
+  width: 70px;
+  margin-right: 42px;
+}
+.lorenz-home img {
+  display: block;
   width: 100%;
+  height: auto;
+}
+.lorenz-home:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+.wide {
+  flex: 1;
   gap: 18px;
 }
 .bar nav a {
@@ -580,6 +594,12 @@ footer {
 }
 
 /* Responsive layout */
+@media (max-width: 1120px) {
+  .lorenz-home {
+    width: 58px;
+    margin-right: 25px;
+  }
+}
 @media (max-width: 1070px) {
   .wrap {
     width: 92%;
@@ -601,6 +621,10 @@ footer {
   }
 }
 @media (max-width: 930px) {
+  .lorenz-home {
+    width: 61px;
+    margin-right: auto;
+  }
   .wide {
     display: none;
   }
